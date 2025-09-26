@@ -1,0 +1,59 @@
+body{
+    background-color: beige;
+}
+
+.margarine-regular {
+  font-family: "Margarine", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.boton{
+    background-color: #d40217;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 100px;
+    border: none;
+}
+
+.rojo{
+    color: #d40217;
+}
+
+#menu a{
+    color: darkgray;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+}
+
+.icono{
+    font-size: 50px;
+    background-color: #d40217;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 2px;
+    border-radius: 5px;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.espacio{
+    margin-top: 10px;
+}
+.fondo_imagen {
+    background-image: url("../img/fondo\ imagen.jpg");
+    background-size:140%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
